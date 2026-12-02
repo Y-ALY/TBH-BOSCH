@@ -1,2 +1,3 @@
 # TBH-BOSCH
-TechON Hackathon 2026, Bosch problem
+
+Winning project at the TECHon Hackathon 2026 for the Bosch challenge.
